@@ -1,0 +1,23 @@
+{
+  "name": "task-board",
+  "version": "1.0.0",
+  "description": "A small TypeScript task board",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "build": "tsc", "dev": "tsx src/index.ts" },
+  "dependencies": {
+    "zod": "^3.23.8",
+    "date-fns": "^3.6.0",
+    "chalk": "^5.3.0",
+    "left-pad": "github:stevemao/left-pad#master",
+    "shared-config": "file:./vendor/shared-config"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.16.0",
+    "@types/node": "^20.14.0",
+    "zod": "^3.22.0"
+  },
+  "peerDependencies": { "react": "^18.0.0" },
+  "optionalDependencies": { "fsevents": "^2.3.3" }
+}
